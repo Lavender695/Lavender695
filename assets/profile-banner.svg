@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="350" viewBox="0 0 1200 350" role="img" aria-labelledby="title desc">
+  <title id="title">Lavender</title>
+  <desc id="desc">A lavender colored editorial banner with books and a small star.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#29243d"/>
+      <stop offset="1" stop-color="#51466e"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d8c9f2"/>
+      <stop offset="1" stop-color="#b7a3d7"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="350" rx="24" fill="url(#bg)"/>
+  <path d="M0 271 C245 213 367 377 614 286 S1006 230 1200 294 V350 H0Z" fill="#63557e" opacity=".3"/>
+  <circle cx="1052" cy="80" r="116" fill="#a98ec9" opacity=".11"/>
+  <circle cx="1081" cy="63" r="62" fill="#d7c2ee" opacity=".09"/>
+  <path d="M46 45 H1154 M46 305 H1154" stroke="#c6b4dc" stroke-opacity=".34"/>
+  <path d="M46 45 V305 M1154 45 V305" stroke="#c6b4dc" stroke-opacity=".2"/>
+  <text x="78" y="94" fill="#cbbce0" font-size="16" font-family="Georgia, serif" letter-spacing="5">A SMALL CORNER OF THE WEB</text>
+  <text x="76" y="197" fill="#f6f0fc" font-size="80" font-family="Georgia, 'Times New Roman', serif">Lavender<tspan fill="#cbb4e8">.</tspan></text>
+  <text x="80" y="252" fill="#ded1ed" font-size="20" font-family="Arial, sans-serif" letter-spacing="1">CODE  /  NOTES  /  LITTLE THINGS</text>
+  <g transform="translate(915 126)">
+    <path d="M-18 130 H202" stroke="#d3c2e9" stroke-width="3" stroke-linecap="round" opacity=".72"/>
+    <rect x="0" y="35" width="33" height="93" rx="3" fill="#b4a1d2"/>
+    <path d="M9 46 V112 M24 46 V112" stroke="#ded1ef" stroke-opacity=".7"/>
+    <rect x="41" y="14" width="42" height="114" rx="3" fill="#ded0e9"/>
+    <path d="M50 31 H74 M50 106 H74" stroke="#8a779d" stroke-width="2"/>
+    <rect x="91" y="43" width="30" height="85" rx="3" fill="#8e7aaf"/>
+    <path d="M100 55 H112 M100 116 H112" stroke="#d6c7ea" stroke-width="2"/>
+    <path d="M126 125 L151 24 L184 32 L159 128Z" fill="url(#glow)"/>
+    <path d="M145 53 L175 60 M134 103 L165 110" stroke="#8e7eaa" stroke-width="2"/>
+    <path d="M174 -11 L178 -2 L187 2 L178 6 L174 15 L170 6 L161 2 L170 -2Z" fill="#eadcf6"/>
+    <circle cx="201" cy="29" r="3" fill="#eadcf6"/>
+  </g>
+</svg>
+
