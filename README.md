@@ -26,9 +26,9 @@
       个人网站 · 响应式界面 · 全站搜索
     </td>
     <td align="left">
-      <strong><a href="https://github.com/Lavender695/Online-Note-Platform">在线笔记平台 ↗</a></strong><br>
-      <code>Next.js</code> <code>Supabase</code> <code>Plate.js</code><br>
-      富文本编辑 · 云端同步 · AI 辅助
+      <strong><a href="https://github.com/Lavender695/xunxing-note-platform">寻星 ↗</a></strong><br>
+      <code>Next.js</code> <code>Plate.js</code> <code>Supabase</code><br>
+      知识笔记 · 富文本编辑 · AI 辅助
     </td>
   </tr>
   <tr>
