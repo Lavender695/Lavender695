@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Hi, I'm Lavender 👋</h1>
-  <p>前端开发学习者 · 喜欢做有细节的网页和实用的小工具</p>
+  <p>Agent 全栈开发学习者 · 致力于将技术转化为真实的价值。</p>
   <p>
     <a href="https://lavender695.github.io/Winters-Cabinet/">个人网站</a>
     &nbsp;·&nbsp;
