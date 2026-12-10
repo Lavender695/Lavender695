@@ -18,26 +18,26 @@
 
 ### Projects
 
-<table width="100%">
+<table align="center">
   <tr>
-    <td width="50%">
+    <td align="left">
       <strong><a href="https://github.com/Lavender695/Winters-Cabinet">Winter's Cabinet ↗</a></strong><br>
       <code>React</code> <code>TypeScript</code> <code>Vite</code><br>
       个人网站 · 响应式界面 · 全站搜索
     </td>
-    <td width="50%">
+    <td align="left">
       <strong><a href="https://github.com/Lavender695/Online-Note-Platform">在线笔记平台 ↗</a></strong><br>
       <code>Next.js</code> <code>Supabase</code> <code>Plate.js</code><br>
       富文本编辑 · 云端同步 · AI 辅助
     </td>
   </tr>
   <tr>
-    <td>
+    <td align="left">
       <strong><a href="https://github.com/Lavender695/chat-app">实时聊天系统 ↗</a></strong><br>
       <code>React</code> <code>WebSocket</code> <code>Node.js</code><br>
       实时消息 · 多端同步
     </td>
-    <td>
+    <td align="left">
       <strong><a href="https://github.com/Lavender695/order-assistant-langchain">课程订单智能助手 ↗</a></strong><br>
       <code>Python</code> <code>LangChain</code> <code>FAISS</code><br>
       RAG 检索 · 工具调用
